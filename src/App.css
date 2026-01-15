@@ -1,0 +1,29 @@
+button{
+  padding: 10px;
+  background-color: rgb(159, 7, 7);
+  color: rgb(14, 2, 54);
+  gap: 10px;
+  display: flex;
+  flex-direction: row;
+  border-radius: 50px;
+}
+.main{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(16, 2, 2, 0.728);
+}
+.heading{
+  display: flex;
+  justify-content: center;
+}
+button:hover{
+  background-color: rgb(0, 255, 76);
+}
+
+
+.card{
+  height: 300px;
+  width: 250px;
+  border-radius: 2px solid black;
+}
